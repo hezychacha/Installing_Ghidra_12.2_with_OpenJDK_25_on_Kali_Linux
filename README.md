@@ -22,8 +22,8 @@ Ghidra 12.2 requires a 64-bit installation of **JDK 25+**. Because Kali Linux of
 ## Prerequisites
 
 Ensure you have downloaded the following archives into your working directory:
-- **OpenJDK 25 (64-bit Linux HotSpot):** `OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz`
-- **Ghidra 12.2 Public Release:** `ghidra_12.2_PUBLIC_20261016.zip`
+- **OpenJDK 25 (64-bit Linux HotSpot):** `OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz` https://adoptium.net/download?link=https%3A%2F%2Fgithub.com%2Fadoptium%2Ftemurin25-binaries%2Freleases%2Fdownload%2Fjdk-25.0.5.1%252B2%2FOpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz&vendor=Adoptium&checksum=760f91b22c3efc9bd1b64ff950598231be82928cc807e30691a0e7a2995a62c0 
+- **Ghidra 12.2 Public Release:** `ghidra_12.2_PUBLIC_20261016.zip` https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip
 
 ---
 
