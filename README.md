@@ -46,6 +46,8 @@ ls /opt/java/
 > [!NOTE]
 > Replace `<JDK_FOLDER>` in the commands below with the exact folder name returned by `ls /opt/java/`.
 
+![Selecting OpenJDK 25 via update-alternatives](screenshots/01-extract-OpenJDK-25.png)
+
 ### 2. Register `java` and `javac` with `update-alternatives`
 Register both the Java runtime (`java`) and compiler (`javac`) with a high priority (`2000`) to override older pre-installed versions:
 
