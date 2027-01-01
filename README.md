@@ -65,8 +65,8 @@ sudo update-alternatives --config javac
 
 When prompted, enter the selection number corresponding to `/opt/java/<JDK_FOLDER>/bin/...` and press **Enter**.
 
-![Selecting OpenJDK 25 via update-alternatives](screenshots/01-update-alternatives.png)
-<!-- Replace with your screenshot showing the interactive update-alternatives selection prompt -->
+![Selecting OpenJDK 25 via update-alternatives](screenshots/02-update-alternatives.png)
+
 
 ### 3. Configure `JAVA_HOME`
 Kali Linux uses Zsh (`~/.zshrc`) by default. Export `JAVA_HOME` and prepend its `bin` directory to your `PATH`:
