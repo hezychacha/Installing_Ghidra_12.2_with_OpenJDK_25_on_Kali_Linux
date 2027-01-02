@@ -56,6 +56,8 @@ sudo update-alternatives --install /usr/bin/java java /opt/java/<JDK_FOLDER>/bin
 sudo update-alternatives --install /usr/bin/javac javac /opt/java/<JDK_FOLDER>/bin/javac 2000
 ```
 
+![Selecting OpenJDK 25 via update-alternatives](screenshots/02-update-alternatives.png)
+
 Verify or manually select your new JDK as the system default:
 
 ```bash
@@ -65,7 +67,7 @@ sudo update-alternatives --config javac
 
 When prompted, enter the selection number corresponding to `/opt/java/<JDK_FOLDER>/bin/...` and press **Enter**.
 
-![Selecting OpenJDK 25 via update-alternatives](screenshots/02-update-alternatives.png)
+![Selecting OpenJDK 25 via update-alternatives](screenshots/03-update-alternatives.png)
 
 
 ### 3. Configure `JAVA_HOME`
